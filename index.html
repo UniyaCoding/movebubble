@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Script Roblox</title>
+  <style>
+    body {
+      font-family: monospace;
+      background: #1e1e1e;
+      color: #dcdcdc;
+      padding: 20px;
+    }
+    pre {
+      background: #2d2d2d;
+      padding: 15px;
+      border-radius: 8px;
+      overflow-x: auto;
+    }
+  </style>
+</head>
+<body>
+  <h2>Roblox Lua Script</h2>
+  <pre>
+fish = script.Parent
+
+for i=1,5 do
+  fish.CFrame = fish.CFrame + Vector3.new(0.1,0.1,0)
+  wait(0.01)
+end
+for i=1,5 do
+  fish.CFrame = fish.CFrame + Vector3.new(-0.1,0.1,0)
+  wait(0.01)
+end
+for i=1,5 do
+  fish.CFrame = fish.CFrame + Vector3.new(0.1,0.1,0)
+  wait(0.01)
+end
+fish:remove()
+  </pre>
+</body>
+</html>
